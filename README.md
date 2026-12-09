@@ -99,7 +99,7 @@ For someone following the repository from scratch, **use `LAB.md` as the primary
 | 04 | ConfigMap and Secret | [README](04-configmap-secret/README.md) | [LAB](04-configmap-secret/LAB.md) | Completed |
 | 05 | Storage: Volume, PV, PVC, and StorageClass | [README](05-storage/README.md) | [LAB](05-storage/LAB.md) | Completed |
 | 06 | Ingress and External Access | [README](06-ingress-external-access/README.md) | [LAB](06-ingress-external-access/LAB.md) | Completed |
-| 07 | RBAC and Kubernetes Security | — | — | Next |
+| 07 | RBAC and Kubernetes Security | [README](07-rbac/README.md) | [LAB](07-rbac/LAB.md) | Available |
 | 08 | NetworkPolicy | — | — | Planned |
 
 ## Reference Lab Environment
@@ -493,4 +493,4 @@ Verify the dependency at that stage
 
 ## Next
 
-**Lesson 07 — RBAC and Kubernetes Security**
+Start [Lesson 07 — RBAC and Kubernetes Security](07-rbac/LAB.md).

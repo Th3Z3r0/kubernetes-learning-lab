@@ -1,0 +1,31 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: lesson07-reader
+  namespace: lesson07-rbac
+automountServiceAccountToken: false
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: lesson07-settings
+  namespace: lesson07-rbac
+data:
+  message: lesson07-public-fixture
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: lesson07-settings
+  namespace: lesson07-other
+data:
+  message: lesson07-other-fixture
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: lesson07-synthetic
+  namespace: lesson07-rbac
+type: Opaque
+stringData:
+  example: synthetic-not-a-credential
