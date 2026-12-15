@@ -99,8 +99,9 @@ For someone following the repository from scratch, **use `LAB.md` as the primary
 | 04 | ConfigMap and Secret | [README](04-configmap-secret/README.md) | [LAB](04-configmap-secret/LAB.md) | Completed |
 | 05 | Storage: Volume, PV, PVC, and StorageClass | [README](05-storage/README.md) | [LAB](05-storage/LAB.md) | Completed |
 | 06 | Ingress and External Access | [README](06-ingress-external-access/README.md) | [LAB](06-ingress-external-access/LAB.md) | Completed |
-| 07 | RBAC and Kubernetes Security | — | — | Next |
-| 08 | NetworkPolicy | — | — | Planned |
+| 07 | Helm Package Management | [README](07-helm/README.md) | [LAB](07-helm/LAB.md) | Ready for lab |
+| 08 | RBAC and Kubernetes Security | — | — | Next |
+| 09 | NetworkPolicy | — | — | Planned |
 
 ## Reference Lab Environment
 
@@ -351,7 +352,7 @@ kubernetes-learning-lab/
         └── ingress-paths.yaml
 ```
 
-Future lesson directories will be added only when their labs begin.
+Future lesson directories will be added only when their labs begin. Lesson 07 includes its own local Helm chart for install, upgrade, rollback, Ingress and cleanup practice.
 
 ## Lesson Documentation Standard
 
