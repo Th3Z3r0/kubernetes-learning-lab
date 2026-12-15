@@ -1,0 +1,6 @@
+apiVersion: v2
+name: lesson06-echo
+description: Small HTTP echo application for the Lesson 06G Helm lifecycle lab
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
